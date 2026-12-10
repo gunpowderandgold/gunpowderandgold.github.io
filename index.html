@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
     <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/core-dark.min.css" media="(prefers-color-scheme: dark)">
 
-    <!-- Muted Nautical Slate + Warm Paper Page Tint + Transparent Ledger Statblocks -->
+    <!-- Muted Nautical Slate + Warm Paper Page Tint + Rulebook Tables & Statblocks -->
     <style>
       :root {
         --theme-color: #4a6b82;
@@ -41,6 +41,42 @@
       .sidebar .app-name-link {
         font-family: 'Cinzel', Georgia, serif;
         letter-spacing: 0.02em;
+      }
+
+      /* Clean Rulebook Styling for Regular Tables */
+      .markdown-section > table {
+        display: table;
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1.5rem 0;
+        background: transparent;
+      }
+      .markdown-section > table thead {
+        border-top: 2px solid rgba(128, 128, 128, 0.45);
+        border-bottom: 2px solid var(--theme-color);
+      }
+      .markdown-section > table tbody {
+        border-bottom: 2px solid rgba(128, 128, 128, 0.45);
+      }
+      .markdown-section > table th {
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        letter-spacing: 0.05em;
+        padding: 0.65rem 0.75rem;
+        border: none;
+        background: transparent;
+      }
+      .markdown-section > table td {
+        padding: 0.6rem 0.75rem;
+        border: none;
+        border-bottom: 1px solid rgba(128, 128, 128, 0.18);
+        background: transparent;
+      }
+      .markdown-section > table tbody tr:nth-child(even) {
+        background: rgba(128, 128, 128, 0.04);
+      }
+      .markdown-section > table tbody tr:last-child td {
+        border-bottom: none;
       }
 
       /* Transparent Ledger Statblocks (applies to blockquotes with a table) */
