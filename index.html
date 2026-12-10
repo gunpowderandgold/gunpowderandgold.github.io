@@ -22,7 +22,14 @@
 
       /* Subtle warm paper page background in Light Mode */
       @media (prefers-color-scheme: light) {
+        :root {
+          --base-background-color: #f8f6f1;
+          --sidebar-background: #f3f0e8;
+        }
+        html,
         body,
+        main,
+        .content,
         .sidebar {
           background-color: #f8f6f1;
         }
