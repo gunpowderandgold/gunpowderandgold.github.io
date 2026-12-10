@@ -14,11 +14,20 @@
     <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
     <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/core-dark.min.css" media="(prefers-color-scheme: dark)">
 
-    <!-- Warm Gold Accent + Typography + Ledger Statblocks -->
+    <!-- Muted Nautical Slate + Warm Paper Page Tint + Transparent Ledger Statblocks -->
     <style>
       :root {
-        --theme-color: #b47b2b;
+        --theme-color: #4a6b82;
       }
+
+      /* Subtle warm paper page background in Light Mode */
+      @media (prefers-color-scheme: light) {
+        body,
+        .sidebar {
+          background-color: #f8f6f1;
+        }
+      }
+
       .markdown-section h1,
       .markdown-section h2,
       .markdown-section h3,
@@ -27,13 +36,12 @@
         letter-spacing: 0.02em;
       }
 
-      /* Statblock Card Styling (applies automatically to blockquotes with a table) */
+      /* Transparent Ledger Statblocks (applies to blockquotes with a table) */
       .markdown-section blockquote:has(table) {
-        border-left: 4px solid var(--theme-color);
-        background: rgba(180, 123, 43, 0.05);
-        padding: 1rem 1.25rem;
-        border-radius: 0 6px 6px 0;
-        margin: 1.5rem 0;
+        border-left: 3px solid var(--theme-color);
+        background: transparent;
+        padding: 0.25rem 0 0.25rem 1.25rem;
+        margin: 1.75rem 0;
       }
       .markdown-section blockquote:has(table) h3 {
         margin-top: 0;
@@ -44,13 +52,14 @@
         width: 100%;
         border-collapse: collapse;
         margin: 0.85rem 0;
+        background: transparent;
       }
       .markdown-section blockquote:has(table) thead {
-        border-top: 2px solid rgba(180, 123, 43, 0.55);
-        border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+        border-top: 2px solid rgba(128, 128, 128, 0.45);
+        border-bottom: 1px solid rgba(128, 128, 128, 0.25);
       }
       .markdown-section blockquote:has(table) tbody {
-        border-bottom: 2px solid rgba(180, 123, 43, 0.55);
+        border-bottom: 2px solid rgba(128, 128, 128, 0.45);
       }
       .markdown-section blockquote:has(table) th {
         text-transform: uppercase;
@@ -59,12 +68,14 @@
         padding: 0.55rem 0.4rem;
         border: none;
         border-right: 1px dashed rgba(128, 128, 128, 0.35);
+        background: transparent;
       }
       .markdown-section blockquote:has(table) td {
         padding: 0.65rem 0.4rem;
         border: none;
         border-right: 1px dashed rgba(128, 128, 128, 0.35);
         font-weight: 600;
+        background: transparent;
       }
       .markdown-section blockquote:has(table) th:last-child,
       .markdown-section blockquote:has(table) td:last-child {
