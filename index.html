@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
     <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/core-dark.min.css" media="(prefers-color-scheme: dark)">
 
-    <!-- Warm Gold Accent + Heading Typography -->
+    <!-- Warm Gold Accent + Typography + Ledger Statblocks -->
     <style>
       :root {
         --theme-color: #b47b2b;
@@ -26,6 +26,53 @@
         font-family: 'Cinzel', Georgia, serif;
         letter-spacing: 0.02em;
       }
+
+      /* Statblock Card Styling (applies automatically to blockquotes with a table) */
+      .markdown-section blockquote:has(table) {
+        border-left: 4px solid var(--theme-color);
+        background: rgba(180, 123, 43, 0.05);
+        padding: 1rem 1.25rem;
+        border-radius: 0 6px 6px 0;
+        margin: 1.5rem 0;
+      }
+      .markdown-section blockquote:has(table) h3 {
+        margin-top: 0;
+        margin-bottom: 0.35rem;
+      }
+      .markdown-section blockquote:has(table) table {
+        display: table;
+        width: 100%;
+        border-collapse: collapse;
+        margin: 0.85rem 0;
+      }
+      .markdown-section blockquote:has(table) thead {
+        border-top: 2px solid rgba(180, 123, 43, 0.55);
+        border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+      }
+      .markdown-section blockquote:has(table) tbody {
+        border-bottom: 2px solid rgba(180, 123, 43, 0.55);
+      }
+      .markdown-section blockquote:has(table) th {
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        letter-spacing: 0.05em;
+        padding: 0.55rem 0.4rem;
+        border: none;
+        border-right: 1px dashed rgba(128, 128, 128, 0.35);
+      }
+      .markdown-section blockquote:has(table) td {
+        padding: 0.65rem 0.4rem;
+        border: none;
+        border-right: 1px dashed rgba(128, 128, 128, 0.35);
+        font-weight: 600;
+      }
+      .markdown-section blockquote:has(table) th:last-child,
+      .markdown-section blockquote:has(table) td:last-child {
+        border-right: none;
+      }
+      .markdown-section blockquote:has(table) ul {
+        margin-bottom: 0;
+      }
     </style>
   </head>
   <body class="loading sidebar-chevron-right">
@@ -36,6 +83,7 @@
       window.$docsify = {
         name: 'Gunpowder and Gold',
         loadSidebar: true,
+        autoHeader: true,
         subMaxLevel: 3,
         collapsibleSidebarGroups: true,
         auto2top: true,
