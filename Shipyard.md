@@ -1,12 +1,14 @@
 
 ## Ship Archetypes
-#### Yawl 
-
-Small rowboats, sometimes equipped with rudimentary sails. Used to transport goods and people between ships and shore. 
-
-Cannot carry weapons. Disabled on any successful hit. 
-
-**Masts** -; **Speed** 1; **Gun Decks** -; **Cargo** 5; **Crew** -
+> ### Yawl
+> *Small rowboats, sometimes equipped with rudimentary sails, used to transport goods and people between ships and shore.*
+>
+> | Masts | Speed | Gun Decks | Cargo | Crew |
+> | :---: | :---: | :---: | :---: | :---: |
+> | — | 1 | — | 5 | — |
+>
+> - **Unarmed:** Cannot carry weapons.
+> - **Fragile:** Disabled on any successful hit.
 
 ---
 #### Cutter 
