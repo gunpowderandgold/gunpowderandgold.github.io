@@ -107,3 +107,18 @@
 > | Masts | Speed | Gun Decks | Cargo | Crew |
 > | :---: | :---: | :---: | :---: | :---: |
 > | 3 | 1 | 4 | 40 | Massive |
+
+## Upgrades 
+
+Ships may equip as many upgrades as they have Masts. 
+
+- **Carronade** +4 lethality when fired at **Close Action**
+- **Mortar** Fireable at Long Shot range
+- **Chase Cannons** Fireable when pursuing 
+- **Stern Cannons** Fireable when fleeing
+- **Swivel Cannons** Small deck-cannons, +4 lethality against individuals 
+- **Crew Quarters** Exchange 10 cargo spaces to increase crew size to next tier 
+- **Overgunned** Exchanges 5 cargo spaces to increase gun decks by 1. 
+- **Copper Bottom** +1 speed 
+- **Reinforced Hull** -2 to Damage Checks 
+- **Armour Plated** -4 to Damage Checks, -1 to Speed 
