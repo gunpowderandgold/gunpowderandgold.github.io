@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Gunpowder and Gold</title>
 
-    <!-- Classic Serif Heading Font (Cinzel) -->
+    <!-- Display Serif (Cinzel for H1) + Editorial Book Serif (Crimson Pro for H2/H3) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
 
     <!-- Docsify v5 Core + Automatic Dark/Light Mode -->
     <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
@@ -35,12 +35,19 @@
         }
       }
 
+      /* Chapter Titles & Site Name: Engraved Display Serif */
       .markdown-section h1,
-      .markdown-section h2,
-      .markdown-section h3,
       .sidebar .app-name-link {
         font-family: 'Cinzel', Georgia, serif;
         letter-spacing: 0.02em;
+      }
+
+      /* Section & Statblock Headings: Classic Book Serif */
+      .markdown-section h2,
+      .markdown-section h3 {
+        font-family: 'Crimson Pro', Georgia, serif;
+        font-weight: 700;
+        letter-spacing: 0.01em;
       }
 
       /* Clean Rulebook Styling for Regular Tables */
@@ -89,6 +96,7 @@
       .markdown-section blockquote:has(table) h3 {
         margin-top: 0;
         margin-bottom: 0.35rem;
+        font-size: 1.4rem;
       }
       .markdown-section blockquote:has(table) table {
         display: table;
