@@ -10,7 +10,6 @@
 > - **Unarmed:** Cannot carry weapons.
 > - **Fragile:** Disabled on any successful hit.
 
----
 
 > ### Cutter
 > *Small, fast vessels popular with smugglers and fishermen. Sometimes mounted with swivel cannons.*
@@ -21,7 +20,6 @@
 >
 > - **Weatherly:** Can sail against the wind.
 
----
 
 > ### Schooner
 > *Small, fast merchant vessels. Prioritises cargo space over firepower.*
@@ -32,7 +30,6 @@
 >
 > - **Light Armament:** Carries only swivels and deck guns, which hit with -2 lethality.
 
----
 
 > ### Sloop
 > *Small, fast vessels popular with pirates and navies.*
@@ -41,7 +38,6 @@
 > | :---: | :---: | :---: | :---: | :---: |
 > | 1 | 3 | 1 | 10 | Small |
 
----
 
 > ### Brigantine
 > *Fast, medium-sized vessels combining speed and firepower. Popular with merchants, pirates and navies.*
@@ -50,7 +46,6 @@
 > | :---: | :---: | :---: | :---: | :---: |
 > | 2 | 3 | 2 | 20 | Medium |
 
----
 
 > ### Fluyt
 > *Slow, spacious merchant vessels, with limited firepower and manoeuvrability.*
@@ -58,8 +53,6 @@
 > | Masts | Speed | Gun Decks | Cargo | Crew |
 > | :---: | :---: | :---: | :---: | :---: |
 > | 2 | 1 | 1 | 45 | Small |
-
----
 
 > ### Hoy
 > *Medium-sized barges used as transport ships and gunboats.*
@@ -70,7 +63,6 @@
 >
 > - **Barge Armament:** Carries a Mortar if used as a gunboat, otherwise carries only deck guns (-2 lethality).
 
----
 
 > ### Indiaman
 > *Massive merchantmen, lightly armed and slow.*
@@ -79,7 +71,6 @@
 > | :---: | :---: | :---: | :---: | :---: |
 > | 3 | 1 | 1 | 70 | Large |
 
----
 
 > ### Frigate
 > *Large military vessels combining speed and firepower. One of the most common navy ships in the Caribbean.*
@@ -88,7 +79,6 @@
 > | :---: | :---: | :---: | :---: | :---: |
 > | 3 | 3 | 3 | 30 | Large |
 
----
 
 > ### Galleon
 > *Archaic sailing vessels, with thick reinforced sides and heavy firepower.*
@@ -99,7 +89,6 @@
 >
 > - **Hull Armour:** Modifies Damage Checks by -2.
 
----
 
 > ### Man-o-War
 > *Mobile artillery batteries, serving as capital ships for the great powers.*
@@ -107,6 +96,7 @@
 > | Masts | Speed | Gun Decks | Cargo | Crew |
 > | :---: | :---: | :---: | :---: | :---: |
 > | 3 | 1 | 4 | 40 | Massive |
+
 
 ## Upgrades 
 
