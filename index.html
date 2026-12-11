@@ -50,6 +50,26 @@
         letter-spacing: 0.01em;
       }
 
+      /* Hide duplicate H1 page titles inside the sidebar sub-navigation */
+      .sidebar-nav ul ul > li:first-child > a[href*="?id="] {
+        display: none;
+      }
+
+      /* Coverpage Styling */
+      section.cover .cover-main > p:last-child a {
+        border-color: var(--theme-color);
+        color: var(--theme-color);
+      }
+      section.cover .cover-main > p:last-child a:last-child {
+        background-color: var(--theme-color);
+        color: #fff;
+      }
+      @media (prefers-color-scheme: dark) {
+        section.cover {
+          background: #1b1e23 !important;
+        }
+      }
+
       /* Clean Rulebook Styling for Regular Tables */
       .markdown-section > table {
         display: table;
@@ -86,11 +106,13 @@
         border-bottom: none;
       }
 
-      /* Transparent Ledger Statblocks (applies to blockquotes with a table) */
+      /* Flush Framed Ledger Statblocks (top & bottom borders, no indentation) */
       .markdown-section blockquote:has(table) {
-        border-left: 3px solid var(--theme-color);
+        border-left: none;
+        border-top: 2px solid var(--theme-color);
+        border-bottom: 2px solid rgba(128, 128, 128, 0.45);
         background: transparent;
-        padding: 0.25rem 0 0.25rem 1.25rem;
+        padding: 0.9rem 0;
         margin: 1.75rem 0;
       }
       .markdown-section blockquote:has(table) h3 {
@@ -145,6 +167,7 @@
       window.$docsify = {
         name: 'Gunpowder and Gold',
         loadSidebar: true,
+        coverpage: true,
         autoHeader: true,
         subMaxLevel: 3,
         collapsibleSidebarGroups: true,
