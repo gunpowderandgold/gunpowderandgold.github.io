@@ -55,21 +55,6 @@
         display: none;
       }
 
-      /* Coverpage Styling */
-      section.cover .cover-main > p:last-child a {
-        border-color: var(--theme-color);
-        color: var(--theme-color);
-      }
-      section.cover .cover-main > p:last-child a:last-child {
-        background-color: var(--theme-color);
-        color: #fff;
-      }
-      @media (prefers-color-scheme: dark) {
-        section.cover {
-          background: #1b1e23 !important;
-        }
-      }
-
       /* Clean Rulebook Styling for Regular Tables */
       .markdown-section > table {
         display: table;
@@ -167,7 +152,6 @@
       window.$docsify = {
         name: 'Gunpowder and Gold',
         loadSidebar: true,
-        coverpage: true,
         autoHeader: true,
         subMaxLevel: 3,
         collapsibleSidebarGroups: true,
