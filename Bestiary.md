@@ -36,3 +36,20 @@
 
 ---
 
+## Boar 
+
+*Disagreeable at the best of times.*
+
+**Evasion:** 0
+**Melee:** 2d6 
+
+| Weapon | Reach | Lethality | Special                        |
+| ------ | ----- | --------- | ------------------------------ |
+| Tusks  | 2     | 2         | Gore: Injuries cause bloodloss |
+**Harm:** Boars are bundles of knotted muscle beneath a thick hide. 
+
+| D20   | Result      |
+| ----- | ----------- |
+| 1-13  | Flesh wound |
+| 14-18 | Injured     |
+| 18+   | Down        |

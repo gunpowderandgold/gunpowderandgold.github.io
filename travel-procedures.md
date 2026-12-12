@@ -12,22 +12,19 @@ Travelling between two points on a map is known as a passage. Passages are measu
 A ship can carry three days' supplies for the entire crew per cargo slot. Supplies are consumed automatically. A captain can order his crew onto *half rations*, consuming supplies at half the normal rate. 
 
 Crews (and characters) who go a day without eating are *famished*, which carries the same penalties as an injury. An injury and morale check must be made on every third day without food. 
+## Encounters 
 
-### Travel Events  
+Each day at sea, encounters checks are made for the Forenoon, Afternoon and Night Watches. Roll a D20, applying the modifiers below. An encounter occurs on a 20 or higher. A natural or modified 1 indicates a challenge or problem on board the player’s ship. 
 
-Once per day, roll on the following table. 
-
-| d6  | Travel Event      |
-| --- | ----------------- |
-| 1   | Active Encounter  |
-| 2   | Passing Encounter |
-| 3   | Hazard            |
-| 4   | Ship Problem      |
-| 5-6 | No event          |
-
-####  Encounters 
-
-Encounters are based on the type of passage, modified by dominant faction in an area. 
+| Circumstance           | Modifier |
+| ---------------------- | -------- |
+| Coastal Waters         | +4       |
+| Trading Route          | +2       |
+| Deep Waters            | -3       |
+| Bad weather            | -2       |
+| Encounter previous day | -2       |
+| Actively searching     | +2       |
+If an encounter takes place, roll on the below tables for inspiration. 
 
 | 2d6 | Coastal Encounters |
 | --- | ------------------ |
