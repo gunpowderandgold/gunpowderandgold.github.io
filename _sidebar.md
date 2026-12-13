@@ -10,4 +10,5 @@
 - Referee Section
 	- [Travel Procedures](travel-procedures.md)
 	- [Weather](weather.md)
-	- [Bestiary](Bestiary.md)
+	- [Bestiary](bestiary.md)
+	- [Spark Tables](spark-tables.md)
