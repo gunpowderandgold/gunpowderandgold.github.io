@@ -1,10 +1,9 @@
 - [Home](/)
 
 - Rules and Characters
-
-  - [Character Creation](character-creation.md)  
-  - [Weapons and Gear](weapons-and-gear.md)
-  - [Violence](Violence.md)
+	- [Violence](Violence.md)
+	- [Character Creation](character-creation.md)  
+	- [Weapons and Gear](weapons-and-gear.md)
 - Life at Sea
   - [Violence at Sea](violence-at-sea.md)
   - [Shipyard](Shipyard.md)

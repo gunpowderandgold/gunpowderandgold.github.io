@@ -32,9 +32,7 @@ Roll with **Advantage** if the target is not in cover or moving.
 
 ### Melee 
 
-Both combatants roll 2d6. If multiple opponents engage a single person, all roll 2d6. The highest roll is taken for the team with the numerical advantage. 
-
-A weapon's reach will give **Advantage** to the combatant with the higher score. 
+Both combatants roll 2d6 and add their skill and weapon reach. If multiple opponents engage a single person, all roll 2d6. The highest roll is taken for the team with the numerical advantage. 
 
 Compare the combatant's rolls 
 
