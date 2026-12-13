@@ -11,7 +11,7 @@ Travelling between two points on a map is known as a passage. Passages are measu
 
 A ship can carry three days' supplies for the entire crew per cargo slot. Supplies are consumed automatically. A captain can order his crew onto *half rations*, consuming supplies at half the normal rate. 
 
-Crews (and characters) who go a day without eating are *famished*, which carries the same penalties as an injury. An injury and morale check must be made on every third day without food. 
+Crews (and characters) who go a day without eating are *disadvantaged.* Characters who go without for three days are *famished*, which carries the same penalties as an injury. An injury and morale check must be made every subsequent day without food. 
 ## Encounters 
 
 Each day at sea, encounters checks are made for the Forenoon, Afternoon and Night Watches. Roll a D20, applying the modifiers below. An encounter occurs on a 20 or higher. A natural or modified 1 indicates a challenge or problem on board the player’s ship. 
