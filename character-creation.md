@@ -11,7 +11,7 @@ What were you before you sailed under the Black Flag?
 | 2   | Soldier      |
 | 3   | Aristo       |
 | 4   | Landlubber   |
-| 5   | Dockside Rat |
+| 5   | Wharf Vermin |
 | 6   | Outcast      |
 
 ## Keepsake 

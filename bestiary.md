@@ -56,4 +56,18 @@
 
 ---
 
-### 
+### Skeleton 
+
+*Best start believing in ghost stories — yer in one!*
+
+**Evasion:** 0
+**Melee**: 2d6 
+**Damage:** As weapon (cutlass, boarding pike, dagger, axe)
+
+**Harm**: Piercing weapons roll with a disadvantage, weapons that do blunt-force damage take an advantage. 
+
+| d20   | Harm                                                                               |
+| ----- | ---------------------------------------------------------------------------------- |
+| 1-10  | Superficial damage.                                                                |
+| 11-19 | The skeleton collapses into a pile of bones, reassembling itself on the next turn. |
+| 20+   | The skeleton collapses into dust and shards of bone.                               |
