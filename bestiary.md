@@ -3,16 +3,19 @@
 ---
 ### Cayman
 
-*Prehistoric beasts lurking in mangrove swamps and dank, dark places.*
+*Prehistoric beasts lurking in mangrove swamps and dank, dark places.*  
 
-**Evasion:** +2 (land) / -2 (water)
-**Melee**: 2d8. If in water they will death-roll their victim, causing a further injury check each subsequent turn. 
+**Evasion:** +2 (land) / -2 (water). 
+
+**Melee**: 2d8. If in water they will death-roll their victim, causing a further injury check each subsequent turn.  
+
 
 | Weapon | Reach | Lethality |
 | ------ | ----- | --------- |
 | Jaws   | 1     | 4         |
 
-**Harm**: They are covered in thick, gnarled hide. Attacks against their soft underbellies are made at an advantage. 
+**Harm**: They are covered in thick, gnarled hide. Attacks against their soft underbellies are made at an advantage.  
+
 
 | d20   | Result                 |
 | ----- | ---------------------- |
@@ -23,15 +26,19 @@
 ---
 ### Jaguar 
 
-*Moonlight caught by a moist fang. The gleam of an eye, the rip of a claw.*
+*Moonlight caught by a moist fang. The gleam of an eye, the rip of a claw.*  
 
-**Evasion:** -4
-**Melee:** 2d6 
+**Evasion:** -4  
+
+**Melee:** 2d6  
+
 
 | Weapon | Reach | Lethality |
 | ------ | ----- | --------- |
 | Fang   | 0     | 2         |
 | Claw   | 1     | 2         |
+
+
 **Harm:** As human. 
 
 ---
@@ -40,13 +47,18 @@
 
 *Disagreeable at the best of times.*
 
-**Evasion:** -2 (when charging)
-**Melee:** 2d6 
+**Evasion:** -2 (when charging)  
+
+**Melee:** 2d6  
+
 
 | Weapon | Reach | Lethality | Special                        |
 | ------ | ----- | --------- | ------------------------------ |
 | Tusks  | 2     | 2         | Gore: Injuries cause bloodloss |
+
+
 **Harm:** Boars are bundles of knotted muscle beneath a thick hide. Attacks from behind roll harm at a disadvantage. 
+
 
 | D20   | Result      |
 | ----- | ----------- |
@@ -58,13 +70,18 @@
 
 ### Skeleton 
 
-*Best start believing in ghost stories — yer in one!*
+*Best start believing in ghost stories — yer in one!*  
 
-**Evasion:** 0
-**Melee**: 2d6 
-**Damage:** As weapon (cutlass, boarding pike, dagger, axe)
 
-**Harm**: Piercing weapons roll with a disadvantage, weapons that do blunt-force damage take an advantage. 
+**Evasion:** 0  
+
+**Melee**: 2d6  
+
+**Damage:** As weapon (cutlass, boarding pike, dagger, axe)  
+
+
+**Harm**: Piercing weapons roll with a disadvantage, weapons that do blunt-force damage take an advantage.  
+
 
 | d20   | Harm                                                                               |
 | ----- | ---------------------------------------------------------------------------------- |

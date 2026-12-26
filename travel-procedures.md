@@ -7,14 +7,17 @@ Travelling between two points on a map is known as a passage. Passages are measu
 **Trade Routes** link major ports together, and are frequented by larger merchantmen - and the pirates who prey on them. 
 
 **Deep Waters** are navigated by only the bravest or most foolhardy of captains. Who knows what lurks in the depths? 
+
 ### Supplies
 
 A ship can carry three days' supplies for the entire crew per cargo slot. Supplies are consumed automatically. A captain can order his crew onto *half rations*, consuming supplies at half the normal rate. 
 
 Crews (and characters) who go a day without eating are *disadvantaged.* Characters who go without for three days are *famished*, which carries the same penalties as an injury. An injury and morale check must be made every subsequent day without food. 
+
 ## Encounters 
 
 Each day at sea, encounters checks are made for the Forenoon, Afternoon and Night Watches. Roll a D20, applying the modifiers below. An encounter occurs on a 20 or higher. A natural or modified 1 indicates a challenge or problem on board the player’s ship. 
+
 
 | Circumstance           | Modifier |
 | ---------------------- | -------- |
@@ -24,6 +27,8 @@ Each day at sea, encounters checks are made for the Forenoon, Afternoon and Nigh
 | Bad weather            | -2       |
 | Encounter previous day | -2       |
 | Actively searching     | +2       |
+
+
 If an encounter takes place, roll on the below tables for inspiration. 
 
 | 2d6 | Coastal Encounters |
